@@ -1,0 +1,7 @@
+
+    A vector database stores and retrieves vector embeddings.
+    It uses similarity search algorithms such as cosine similarity
+    and approximate nearest neighbors (ANN).
+    Examples of vector databases include Pinecone, Chroma,
+    Weaviate, and FAISS.
+    

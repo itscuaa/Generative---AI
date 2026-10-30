@@ -1,0 +1,7 @@
+Document Chunking
+
+Chunking divides a long document into smaller passages that can be embedded and retrieved individually. It helps a retrieval system return focused context instead of passing an entire document to a language model.
+
+Chunk size affects both retrieval and generation. Very small chunks may omit context needed to understand a statement. Very large chunks may combine unrelated material, reduce retrieval precision, and consume more of the model's context window. Overlap between neighboring chunks can preserve information that crosses a boundary, but excessive overlap increases storage and may return duplicate content.
+
+There is no universally best chunk size or overlap. Begin with a strategy suited to the document structure, such as splitting on headings or paragraphs, then evaluate it using representative questions. Inspect retrieved passages and measure whether they contain enough context to support answers. Keep metadata such as filename, section, and page number attached to each chunk for source attribution.

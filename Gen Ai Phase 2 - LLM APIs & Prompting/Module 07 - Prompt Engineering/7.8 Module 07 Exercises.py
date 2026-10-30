@@ -392,3 +392,8 @@ if __name__ == "__main__":
     # run_json_repair_demo()
     # run_cot_demo()
     run_cot_demo()
+
+# Exercise 1 = Review kode
+# Exercise 2 = Mengelola prompt
+# Exercise 3 = Memperbaiki JSON
+# Exercise 4 = Membandingkan/ranking model AI

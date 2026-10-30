@@ -1,0 +1,7 @@
+Vector Databases
+
+A vector database stores vectors together with identifiers and optional metadata. It supports similarity search, which finds vectors close to a query vector, and can often restrict results using metadata filters such as year, topic, or document type.
+
+Vector search commonly uses approximate nearest-neighbor indexes to search large collections efficiently. Approximate methods trade some recall or search accuracy for lower latency and resource use. Exact search may be suitable for smaller collections or cases where exhaustive comparison is practical.
+
+When choosing a vector database, consider the expected corpus size, filtering needs, update patterns, deployment model, latency, backup strategy, and operational cost. Measure retrieval quality on representative queries rather than selecting a system based only on benchmark claims. Store useful source metadata with each chunk so applications can filter results and identify supporting documents.

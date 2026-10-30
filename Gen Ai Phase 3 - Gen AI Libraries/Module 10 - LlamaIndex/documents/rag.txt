@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation (RAG)
+
+Retrieval-augmented generation combines information retrieval with language-model generation. Instead of relying only on knowledge stored in model parameters, a RAG application searches a collection of external documents for passages relevant to a question.
+
+A typical RAG workflow ingests documents, splits them into chunks, creates embeddings, and stores the chunks in an index. At query time, the application embeds the question, retrieves relevant chunks, and supplies those chunks as context to the language model. The model then generates an answer grounded in the retrieved information.
+
+RAG is useful when answers should reflect private, specialized, or frequently updated information. Updating the document collection can refresh the knowledge available to the system without retraining the language model. RAG does not guarantee correctness: retrieval can miss important passages, and a model can still misinterpret or overstate the provided context. Evaluate retrieval relevance and answer faithfulness separately.

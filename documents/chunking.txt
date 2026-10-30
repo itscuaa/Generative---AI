@@ -1,0 +1,7 @@
+
+    Document chunking is the process of splitting large documents
+    into smaller text segments. Chunking helps improve retrieval
+    accuracy and makes it easier for language models to process
+    large amounts of information. Common strategies include
+    fixed-size chunking and sentence-based chunking.
+    

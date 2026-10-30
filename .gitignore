@@ -1,0 +1,18 @@
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local databases
+*.db
+*.sqlite3

@@ -1,0 +1,7 @@
+Text Embeddings
+
+An embedding model converts text into a vector of numbers that represents aspects of its meaning. Texts with related meanings often have vectors that are close under a vector similarity measure, even when they do not use exactly the same words.
+
+Applications use embeddings for semantic search, clustering, recommendations, and retrieval-augmented generation. A search system embeds documents when they are indexed and embeds a user's query at search time. It then compares the query vector with document vectors to find relevant candidates.
+
+Embedding models differ in language coverage, dimensions, training data, and performance on particular tasks. The same embedding model and compatible preprocessing should generally be used for both indexed documents and queries. Changing the embedding model usually requires rebuilding the document embeddings. Similarity scores are ranking signals, not direct guarantees that a passage is correct or relevant.

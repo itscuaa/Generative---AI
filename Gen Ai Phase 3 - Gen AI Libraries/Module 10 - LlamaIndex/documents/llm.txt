@@ -1,0 +1,7 @@
+Large Language Models
+
+A large language model (LLM) generates text from an input prompt and its learned parameters. It can summarize, explain, transform, and reason about supplied text, but its output may be incomplete, outdated, or unsupported by evidence.
+
+In a retrieval-augmented application, the prompt can include retrieved document passages alongside the user's question. The model uses that context to produce an answer, while the application can return the source filenames or passages for verification. Clear instructions should ask the model to stay within the evidence and acknowledge when the provided documents do not answer the question.
+
+Model selection involves tradeoffs among output quality, latency, context-window size, reliability, privacy, and cost. Evaluate a model with representative tasks and monitor the results after changes to prompts, models, or source data. A fluent response should not be treated as proof that its claims are correct.

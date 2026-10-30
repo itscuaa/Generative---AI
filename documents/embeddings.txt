@@ -1,0 +1,7 @@
+
+    Embeddings are numerical representations of text.
+    They transform words, sentences, and documents into vectors.
+    Similar meanings are represented by vectors that are close
+    together in vector space. Embeddings are commonly used
+    for semantic search and information retrieval.
+    

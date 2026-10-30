@@ -1,0 +1,7 @@
+
+    Large Language Models (LLMs) are artificial intelligence
+    models trained on large amounts of text data.
+    They can perform tasks such as text generation,
+    summarization, translation, and question answering.
+    LLMs are commonly used in RAG applications.
+    
